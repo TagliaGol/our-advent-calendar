@@ -1,171 +1,242 @@
 
-// Calendario dell'Avvento: sblocco a mezzanotte italiana.
-const TIME_ZONE = "Europe/Rome";
-
 const memories = [
   {
-  title: "Sempre te ❤️",
-  message: "Se dovessi scegliere ancora, sceglierei sempre te. ❤️",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/925F476F-F371-46BC-93FD-3E50B3B1D2B9.jpg"
-},
-{
-  title: "Il tuo sorriso",
-  message: "Il tuo sorriso è una delle mie cose preferite.",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_1410.jpg"
-},
-{
-  title: "La parte più bella",
-  message: "Sei la parte più bella delle mie giornate.",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_5357.JPG"
-},
+    title: "Sempre te ❤️",
+    message: "Se dovessi scegliere ancora, sceglierei sempre te. ❤️",
+    photo: "925F476F-F371-46BC-93FD-3E50B3B1D2B9.jpg"
+  },
   {
-  title: "Il tuo sorriso",
-  message: "Non mi stancherei mai dei tuoi abbracci.",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_3160.JPG"
-},
-{
-  title: "Insieme",
-  message: "Con te anche il niente diventa qualcosa di speciale.",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/8E0B3774-C6B2-4157-8EB6-644D3AFC9C5A.JPG"
-},
-{
-  title: "Il mio pensiero felice",
-  message: "Sei il mio pensiero felice.",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_1068.jpg"
-},
-{
-  title: "Le tue stranezze",
-  message: "Amo anche le tue piccole stranezze.",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_5354.JPG"
-},
-{
-  title: "Momenti nostri",
-  message: "Vorrei poter fermare certi momenti con te.",
-  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_0170.JPG"
-},
-  { title: "Ovunque", message: "Ovunque, purché insieme." },
-  { title: "Il mio posto sicuro", message: "Sei il mio posto sicuro." },
-  { title: "La nostra storia", message: "Non cambierei la nostra storia con nessun'altra." },
-  { title: "La mia persona", message: "Grazie per essere la mia persona." },
-  { title: "Ogni giorno", message: "Mi fai innamorare anche nelle giornate più normali." },
-  { title: "Semplicemente tu", message: "Tu, con tutti i tuoi pregi e difetti: sempre tu." },
-  { title: "Il mio sorriso", message: "Il mio sorriso preferito nasce spesso da te." },
-  { title: "Quello che abbiamo", message: "Quello che abbiamo è una delle cose più belle che ho." },
-  { title: "Ancora ricordi", message: "Se c'è una certezza, è che voglio ancora tanti ricordi con te." },
-  { title: "Oggi e domani", message: "Sei il mio oggi e una parte di tutti i miei domani." },
-  { title: "Tutto quello che verrà", message: "Non vedo l'ora di vivere tutto quello che ci aspetta." },
-  { title: "Casa", message: "Casa, per me, ha un po' il tuo nome." },
-  { title: "Speciale", message: "Sei molto più speciale di quanto immagini." },
-  { title: "Altre mille avventure", message: "Altre mille avventure, risate e momenti solo nostri." },
-  { title: "Il regalo più bello", message: "Il regalo più bello è averti nella mia vita." },
-  { title: "Buon Natale, amore mio ❤️", message: "Buon Natale, amore mio. Ti sceglierei altre mille volte. ❤️" }
+    title: "Il tuo sorriso",
+    message: "Il tuo sorriso è una delle mie cose preferite.",
+    photo: "IMG_1410.jpg"
+  },
+  {
+    title: "La parte più bella",
+    message: "Sei la parte più bella delle mie giornate.",
+    photo: "IMG_5357.JPG"
+  },
+  {
+    title: "Un abbraccio",
+    message: "Non mi stancherei mai dei tuoi abbracci.",
+    photo: "IMG_3160.JPG"
+  },
+  {
+    title: "Insieme",
+    message: "Con te anche il niente diventa qualcosa di speciale.",
+    photo: "8E0B3774-C6B2-4157-8EB6-644D3AFC9C5A.JPG"
+  },
+  {
+    title: "Il mio pensiero felice",
+    message: "Sei il mio pensiero felice.",
+    photo: "IMG_1068.jpg"
+  },
+  {
+    title: "Le tue stranezze",
+    message: "Amo anche le tue piccole stranezze.",
+    photo: "IMG_5354.JPG"
+  },
+  {
+    title: "Momenti nostri",
+    message: "Vorrei poter fermare certi momenti con te.",
+    photo: "IMG_0170.JPG"
+  },
+  {
+    title: "Ovunque",
+    message: "Ovunque, purché insieme.",
+    photo: "IMG_6756.jpg"
+  },
+  {
+    title: "Il mio posto sicuro",
+    message: "Sei il mio posto sicuro.",
+    photo: "IMG_3030.JPG"
+  },
+  {
+    title: "La nostra storia",
+    message: "Non cambierei la nostra storia con nessun'altra.",
+    photo: "IMG_1013.jpg"
+  },
+  {
+    title: "La mia persona",
+    message: "Grazie per essere la mia persona.",
+    photo: "IMG_0912.JPG"
+  },
+  {
+    title: "Ogni giorno",
+    message: "Mi fai innamorare anche nelle giornate più normali.",
+    photo: "d5e598c3-e5be-4af3-8afe-0a533955ca19.JPG"
+  },
+  {
+    title: "Semplicemente tu",
+    message: "Tu, con tutti i tuoi pregi e difetti: sempre tu.",
+    photo: "IMG_9556.jpg"
+  },
+  {
+    title: "Il mio sorriso",
+    message: "Il mio sorriso preferito nasce spesso da te.",
+    photo: "IMG_6763.jpg"
+  },
+  {
+    title: "Quello che abbiamo",
+    message: "Quello che abbiamo è una delle cose più belle che ho.",
+    photo: "Foto del 21-11-26 alle 06.15 2.JPG"
+  },
+  {
+    title: "Ancora ricordi",
+    message: "Se c'è una certezza, è che voglio ancora tanti ricordi con te.",
+    photo: "IMG_8204.jpg"
+  },
+  {
+    title: "Oggi e domani",
+    message: "Sei il mio oggi e una parte di tutti i miei domani.",
+    photo: "IMG_5348.JPG"
+  },
+  {
+    title: "Tutto quello che verrà",
+    message: "Non vedo l'ora di vivere tutto quello che ci aspetta.",
+    photo: "IMG_6507.jpg"
+  },
+  {
+    title: "Casa",
+    message: "Casa, per me, ha un po' il tuo nome.",
+    photo: "IMG_1427.jpg"
+  },
+  {
+    title: "Speciale",
+    message: "Sei molto più speciale di quanto immagini.",
+    photo: "IMG_9453.jpg"
+  },
+  {
+    title: "Altre mille avventure",
+    message: "Altre mille avventure, risate e momenti solo nostri.",
+    photo: "IMG_6757.jpg"
+  },
+  {
+    title: "Il regalo più bello",
+    message: "Il regalo più bello è averti nella mia vita.",
+    photo: "IMG_8233.jpg"
+  },
+  {
+    title: "Buon Natale, amore mio ❤️",
+    message: "Buon Natale, amore mio. Ti sceglierei altre mille volte. ❤️",
+    photo: "IMG_7861.jpg"
+  }
 ];
 
-function italianDateParts() {
+const calendar = document.getElementById("calendar-grid");
+const progressText = document.getElementById("progress-text");
+const progressFill = document.getElementById("progress-fill");
+
+const modal = document.getElementById("memory-modal");
+const modalDay = document.getElementById("modal-day");
+const modalTitle = document.getElementById("memory-title");
+const modalMessage = document.getElementById("memory-message");
+const photoWrap = document.getElementById("memory-photo-wrap");
+const modalPhoto = document.getElementById("memory-photo");
+const songLink = document.getElementById("song-link");
+
+function getItalianDate() {
   const parts = new Intl.DateTimeFormat("en-GB", {
-    timeZone: TIME_ZONE,
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric"
+    timeZone: "Europe/Rome",
+    year: "numeric",
+    month: "numeric",
+    day: "numeric"
   }).formatToParts(new Date());
 
-  return Object.fromEntries(
-    parts
-      .filter(part => part.type !== "literal")
-      .map(part => [part.type, Number(part.value)])
-  );
+  const date = {};
+
+  parts.forEach(part => {
+    if (part.type !== "literal") {
+      date[part.type] = Number(part.value);
+    }
+  });
+
+  return date;
 }
 
 function unlockedCount() {
-  const { day, month } = italianDateParts();
+  const { month, day } = getItalianDate();
 
   if (month < 12) return 0;
   if (month > 12) return 24;
 
-  return Math.max(0, Math.min(24, day));
+  return Math.min(day, 24);
 }
 
-const grid = document.getElementById("calendar-grid");
-const modal = document.getElementById("memory-modal");
-
 function renderCalendar() {
-  const count = unlockedCount();
-  grid.innerHTML = "";
+  const unlocked = unlockedCount();
+
+  calendar.innerHTML = "";
 
   memories.forEach((memory, index) => {
     const day = index + 1;
-    const isOpen = day <= count;
+    const isUnlocked = day <= unlocked;
 
     const button = document.createElement("button");
-    button.className = "door";
     button.type = "button";
-    button.disabled = !isOpen;
-
+    button.className = "door";
+    button.disabled = !isUnlocked;
     button.setAttribute(
       "aria-label",
-      isOpen
-        ? `Apri il giorno ${day}`
-        : `Giorno ${day}, ancora bloccato`
+      isUnlocked ? `Apri il giorno ${day}` : `Giorno ${day}, non ancora disponibile`
     );
 
-    button.innerHTML = `
-      <span class="door-icon">${isOpen ? "✦" : "🔒"}</span>
-      <span class="door-number">${String(day).padStart(2, "0")}</span>
-      <span class="door-label">${isOpen ? "Apri il ricordo" : "In attesa"}</span>
-    `;
+    const number = document.createElement("span");
+    number.className = "door-number";
+    number.textContent = day;
 
-    if (isOpen) {
+    const icon = document.createElement("span");
+    icon.className = "door-icon";
+    icon.textContent = isUnlocked ? "✦" : "✧";
+
+    const label = document.createElement("span");
+    label.className = "door-label";
+    label.textContent = isUnlocked ? "Apri il ricordo" : "In arrivo";
+
+    button.append(number, icon, label);
+
+    if (isUnlocked) {
       button.addEventListener("click", () => openMemory(day));
     }
 
-    grid.appendChild(button);
+    calendar.appendChild(button);
   });
 
-  document.getElementById("progress-text").textContent = `${count} / 24`;
-  document.getElementById("progress-fill").style.width =
-    `${(count / 24) * 100}%`;
+  progressText.textContent = `${unlocked} / 24`;
+  progressFill.style.width = `${(unlocked / 24) * 100}%`;
 }
 
 function openMemory(day) {
+  if (day > unlockedCount()) return;
+
   const memory = memories[day - 1];
-  if (!memory || day > unlockedCount()) return;
 
-  document.getElementById("modal-day").textContent =
-    `GIORNO ${String(day).padStart(2, "0")}`;
-
-  document.getElementById("memory-title").textContent = memory.title;
-  document.getElementById("memory-message").textContent = memory.message;
-
-  const photoWrap = document.getElementById("memory-photo-wrap");
-  const photo = document.getElementById("memory-photo");
+  modalDay.textContent = `GIORNO ${day}`;
+  modalTitle.textContent = memory.title;
+  modalMessage.textContent = memory.message;
 
   if (memory.photo) {
-    photo.src = memory.photo;
+    modalPhoto.src = memory.photo;
     photoWrap.hidden = false;
   } else {
-    photo.removeAttribute("src");
+    modalPhoto.removeAttribute("src");
     photoWrap.hidden = true;
   }
 
-  const song = document.getElementById("song-link");
-
   if (memory.songUrl) {
-    song.href = memory.songUrl;
-    song.hidden = false;
+    songLink.href = memory.songUrl;
+    songLink.hidden = false;
   } else {
-    song.removeAttribute("href");
-    song.hidden = true;
+    songLink.removeAttribute("href");
+    songLink.hidden = true;
   }
 
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
-  document.body.style.overflow = "hidden";
 }
 
 function closeMemory() {
   modal.classList.remove("open");
   modal.setAttribute("aria-hidden", "true");
-  document.body.style.overflow = "";
 }
 
 modal.querySelectorAll("[data-close]").forEach(element => {
@@ -173,19 +244,21 @@ modal.querySelectorAll("[data-close]").forEach(element => {
 });
 
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape") closeMemory();
+  if (event.key === "Escape" && modal.classList.contains("open")) {
+    closeMemory();
+  }
 });
+
+let lastUnlocked = unlockedCount();
 
 renderCalendar();
 
-// Controlla ogni 30 secondi se è cambiato il giorno in Italia.
+// Controlla ogni 30 secondi se è scattata la mezzanotte italiana.
 setInterval(() => {
-  const currentCount = unlockedCount();
-  const displayedCount = Number(
-    document.getElementById("progress-text").textContent.split(" ")[0]
-  );
+  const currentUnlocked = unlockedCount();
 
-  if (currentCount !== displayedCount) {
+  if (currentUnlocked !== lastUnlocked) {
+    lastUnlocked = currentUnlocked;
     renderCalendar();
   }
-}, 30_000);
+}, 30000);
