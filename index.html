@@ -1,60 +1,264 @@
-<!doctype html>
-<html lang="it">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#35131f">
-  <title>24 giorni, un solo noi ❤️</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-photo" aria-hidden="true"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span>✦</span> DICEMBRE, INSIEME <span>✦</span></p>
-        <h1>24 giorni,<br><em>un solo noi.</em></h1>
-        <p class="intro">Un piccolo pensiero per rendere speciale ogni giorno che ci avvicina al Natale.</p>
-        <a class="gold-button" href="#calendar">Apri il tuo calendario <span>↓</span></a>
-        <p class="signature">Con tutto il mio amore <span>♥</span></p>
-      </div>
-      <div class="hero-bottom">SCORRI PER SCOPRIRE</div>
-    </section>
 
-    <section class="calendar-section" id="calendar">
-      <div class="section-heading">
-        <p class="eyebrow">IL NOSTRO DICEMBRE</p>
-        <h2>Un giorno alla volta</h2>
-        <p>Ogni casellina custodisce un pezzetto di noi.</p>
-      </div>
-      <div class="progress-wrap">
-        <div class="progress-label"><span>Il conto alla rovescia</span><strong id="progress-text">0 / 24</strong></div>
-        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
-      </div>
-      <div class="calendar-grid" id="calendar-grid" aria-label="Calendario dell'Avvento"></div>
-      <p class="timezone-note">Le nuove caselline si aprono ogni giorno a mezzanotte, secondo l'ora italiana.</p>
-      <footer>Fatto con amore, per te <span>♥</span></footer>
-    </section>
-  </main>
+const memories = [
+  {
+    title: "Sempre te ❤️",
+    message: "Se dovessi scegliere ancora, sceglierei sempre te. ❤️",
+    photo: "925F476F-F371-46BC-93FD-3E50B3B1D2B9.jpg"
+  },
+  {
+    title: "Il tuo sorriso",
+    message: "Il tuo sorriso è una delle mie cose preferite.",
+    photo: "IMG_1410.jpg"
+  },
+  {
+    title: "La parte più bella",
+    message: "Sei la parte più bella delle mie giornate.",
+    photo: "IMG_5357.JPG"
+  },
+  {
+    title: "Un abbraccio",
+    message: "Non mi stancherei mai dei tuoi abbracci.",
+    photo: "IMG_3160.JPG"
+  },
+  {
+    title: "Insieme",
+    message: "Con te anche il niente diventa qualcosa di speciale.",
+    photo: "8E0B3774-C6B2-4157-8EB6-644D3AFC9C5A.JPG"
+  },
+  {
+    title: "Il mio pensiero felice",
+    message: "Sei il mio pensiero felice.",
+    photo: "IMG_1068.jpg"
+  },
+  {
+    title: "Le tue stranezze",
+    message: "Amo anche le tue piccole stranezze.",
+    photo: "IMG_5354.JPG"
+  },
+  {
+    title: "Momenti nostri",
+    message: "Vorrei poter fermare certi momenti con te.",
+    photo: "IMG_0170.JPG"
+  },
+  {
+    title: "Ovunque",
+    message: "Ovunque, purché insieme.",
+    photo: "IMG_6756.jpg"
+  },
+  {
+    title: "Il mio posto sicuro",
+    message: "Sei il mio posto sicuro.",
+    photo: "IMG_3030.JPG"
+  },
+  {
+    title: "La nostra storia",
+    message: "Non cambierei la nostra storia con nessun'altra.",
+    photo: "IMG_1013.jpg"
+  },
+  {
+    title: "La mia persona",
+    message: "Grazie per essere la mia persona.",
+    photo: "IMG_0912.JPG"
+  },
+  {
+    title: "Ogni giorno",
+    message: "Mi fai innamorare anche nelle giornate più normali.",
+    photo: "d5e598c3-e5be-4af3-8afe-0a533955ca19.JPG"
+  },
+  {
+    title: "Semplicemente tu",
+    message: "Tu, con tutti i tuoi pregi e difetti: sempre tu.",
+    photo: "IMG_9556.jpg"
+  },
+  {
+    title: "Il mio sorriso",
+    message: "Il mio sorriso preferito nasce spesso da te.",
+    photo: "IMG_6763.jpg"
+  },
+  {
+    title: "Quello che abbiamo",
+    message: "Quello che abbiamo è una delle cose più belle che ho.",
+    photo: "Foto del 21-11-26 alle 06.15 2.JPG"
+  },
+  {
+    title: "Ancora ricordi",
+    message: "Se c'è una certezza, è che voglio ancora tanti ricordi con te.",
+    photo: "IMG_8204.jpg"
+  },
+  {
+    title: "Oggi e domani",
+    message: "Sei il mio oggi e una parte di tutti i miei domani.",
+    photo: "IMG_5348.JPG"
+  },
+  {
+    title: "Tutto quello che verrà",
+    message: "Non vedo l'ora di vivere tutto quello che ci aspetta.",
+    photo: "IMG_6507.jpg"
+  },
+  {
+    title: "Casa",
+    message: "Casa, per me, ha un po' il tuo nome.",
+    photo: "IMG_1427.jpg"
+  },
+  {
+    title: "Speciale",
+    message: "Sei molto più speciale di quanto immagini.",
+    photo: "IMG_9453.jpg"
+  },
+  {
+    title: "Altre mille avventure",
+    message: "Altre mille avventure, risate e momenti solo nostri.",
+    photo: "IMG_6757.jpg"
+  },
+  {
+    title: "Il regalo più bello",
+    message: "Il regalo più bello è averti nella mia vita.",
+    photo: "IMG_8233.jpg"
+  },
+  {
+    title: "Buon Natale, amore mio ❤️",
+    message: "Buon Natale, amore mio. Ti sceglierei altre mille volte. ❤️",
+    photo: "IMG_7861.jpg"
+  }
+];
 
-  <div class="modal" id="memory-modal" aria-hidden="true">
-    <div class="modal-backdrop" data-close></div>
-    <article class="memory-card" role="dialog" aria-modal="true" aria-labelledby="memory-title">
-      <button class="close-button" type="button" aria-label="Chiudi" data-close>×</button>
-      <p class="modal-day" id="modal-day">GIORNO 1</p>
-      <h2 id="memory-title">Un piccolo pensiero</h2>
-      <div class="memory-photo-wrap" id="memory-photo-wrap" hidden><img id="memory-photo" alt="Un nostro ricordo"></div>
-      <p class="memory-message" id="memory-message"></p>
-      <a class="song-link" id="song-link" target="_blank" rel="noopener" hidden>Ascolta la nostra canzone ♫</a>
-      <p class="modal-signoff">Ti Amo. <span>♥</span></p>
-    </article>
-  </div>
-  <script src="script.js"></script>
-</body>
-</html>
+const calendar = document.getElementById("calendar-grid");
+const progressText = document.getElementById("progress-text");
+const progressFill = document.getElementById("progress-fill");
+
+const modal = document.getElementById("memory-modal");
+const modalDay = document.getElementById("modal-day");
+const modalTitle = document.getElementById("memory-title");
+const modalMessage = document.getElementById("memory-message");
+const photoWrap = document.getElementById("memory-photo-wrap");
+const modalPhoto = document.getElementById("memory-photo");
+const songLink = document.getElementById("song-link");
+
+function getItalianDate() {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Rome",
+    year: "numeric",
+    month: "numeric",
+    day: "numeric"
+  }).formatToParts(new Date());
+
+  const date = {};
+
+  parts.forEach(part => {
+    if (part.type !== "literal") {
+      date[part.type] = Number(part.value);
+    }
+  });
+
+  return date;
+}
+
+function unlockedCount() {
+  const { month, day } = getItalianDate();
+
+  if (month < 12) return 0;
+  if (month > 12) return 24;
+
+  return Math.min(day, 24);
+}
+
+function renderCalendar() {
+  const unlocked = unlockedCount();
+
+  calendar.innerHTML = "";
+
+  memories.forEach((memory, index) => {
+    const day = index + 1;
+    const isUnlocked = day <= unlocked;
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "door";
+    button.disabled = !isUnlocked;
+    button.setAttribute(
+      "aria-label",
+      isUnlocked ? `Apri il giorno ${day}` : `Giorno ${day}, non ancora disponibile`
+    );
+
+    const number = document.createElement("span");
+    number.className = "door-number";
+    number.textContent = day;
+
+    const icon = document.createElement("span");
+    icon.className = "door-icon";
+    icon.textContent = isUnlocked ? "✦" : "✧";
+
+    const label = document.createElement("span");
+    label.className = "door-label";
+    label.textContent = isUnlocked ? "Apri il ricordo" : "In arrivo";
+
+    button.append(number, icon, label);
+
+    if (isUnlocked) {
+      button.addEventListener("click", () => openMemory(day));
+    }
+
+    calendar.appendChild(button);
+  });
+
+  progressText.textContent = `${unlocked} / 24`;
+  progressFill.style.width = `${(unlocked / 24) * 100}%`;
+}
+
+function openMemory(day) {
+  if (day > unlockedCount()) return;
+
+  const memory = memories[day - 1];
+
+  modalDay.textContent = `GIORNO ${day}`;
+  modalTitle.textContent = memory.title;
+  modalMessage.textContent = memory.message;
+
+  if (memory.photo) {
+    modalPhoto.src = memory.photo;
+    photoWrap.hidden = false;
+  } else {
+    modalPhoto.removeAttribute("src");
+    photoWrap.hidden = true;
+  }
+
+  if (memory.songUrl) {
+    songLink.href = memory.songUrl;
+    songLink.hidden = false;
+  } else {
+    songLink.removeAttribute("href");
+    songLink.hidden = true;
+  }
+
+  modal.classList.add("open");
+  modal.setAttribute("aria-hidden", "false");
+}
+
+function closeMemory() {
+  modal.classList.remove("open");
+  modal.setAttribute("aria-hidden", "true");
+}
+
+modal.querySelectorAll("[data-close]").forEach(element => {
+  element.addEventListener("click", closeMemory);
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && modal.classList.contains("open")) {
+    closeMemory();
+  }
+});
+
+let lastUnlocked = unlockedCount();
+
+renderCalendar();
+
+// Controlla ogni 30 secondi se è scattata la mezzanotte italiana.
+setInterval(() => {
+  const currentUnlocked = unlockedCount();
+
+  if (currentUnlocked !== lastUnlocked) {
+    lastUnlocked = currentUnlocked;
+    renderCalendar();
+  }
+}, 30000);
