@@ -1,158 +1,154 @@
 
-const spotifySearch = (title, artist) =>
-  `https://open.spotify.com/search/${encodeURIComponent(title + " " + artist)}`;
-
 const memories = [
-  {
-    title: "Il nostro inizio ❤️",
-    message: "Ogni bella storia ha un inizio. La nostra è la mia preferita.",
-    photo: "925F476F-F371-46BC-93FD-3E50B3B1D2B9.jpg",
-    songUrl: spotifySearch("The Night We Met", "Lord Huron")
-  },
   {
     title: "Sempre te ❤️",
     message: "Se dovessi scegliere ancora, sceglierei sempre te. ❤️",
-    photo: "IMG_1410.jpg",
-    songUrl: spotifySearch("Stella Nera", "DJ Shocca")
+    photo: "925F476F-F371-46BC-93FD-3E50B3B1D2B9.jpg",
+    songUrl: "https://open.spotify.com/track/5yJaXWIErrrsjQ3J0eR5aK"
   },
   {
     title: "Il tuo sorriso",
     message: "Il tuo sorriso è una delle mie cose preferite.",
+    photo: "IMG_1410.jpg",
+    songUrl: "https://open.spotify.com/track/67JHtS2OBK5fz392dD6bNB"
+  },
+  {
+    title: "La parte più bella",
+    message: "Sei la parte più bella delle mie giornate.",
     photo: "IMG_5357.JPG",
-    songUrl: spotifySearch("Sun Is Shining", "Axwell Ingrosso")
+    songUrl: "https://open.spotify.com/track/40mUdHXsQS3O5iNMXIPL2J"
   },
   {
-    title: "Un po' di energia",
-    message: "Con te anche i momenti più semplici diventano indimenticabili.",
+    title: "Un abbraccio",
+    message: "Non mi stancherei mai dei tuoi abbracci.",
     photo: "IMG_3160.JPG",
-    songUrl: spotifySearch("Jump Around", "House of Pain")
+    songUrl: "https://open.spotify.com/track/7L93GESzq43UkKUt5FsOCq"
   },
   {
-    title: "Vita",
+    title: "Insieme",
     message: "Con te anche il niente diventa qualcosa di speciale.",
     photo: "8E0B3774-C6B2-4157-8EB6-644D3AFC9C5A.JPG",
-    songUrl: spotifySearch("Vita", "Gianni Morandi Lucio Dalla")
+    songUrl: "https://open.spotify.com/track/15eXEL7oumGvSSCZVNiYV9"
   },
   {
     title: "Il mio pensiero felice",
     message: "Sei il mio pensiero felice.",
     photo: "IMG_1068.jpg",
-    songUrl: spotifySearch("Sono io", "MACE")
+    songUrl: "https://open.spotify.com/track/73gEkcEHuHJnLoPUTi5Xxl"
   },
   {
     title: "Le tue stranezze",
     message: "Amo anche le tue piccole stranezze.",
     photo: "IMG_5354.JPG",
-    songUrl: spotifySearch("Ti penso sempre", "Chiello")
+    songUrl: "https://open.spotify.com/track/15RaJcxk9ng0GahyzI6q3g"
   },
   {
     title: "Momenti nostri",
     message: "Vorrei poter fermare certi momenti con te.",
     photo: "IMG_0170.JPG",
-    songUrl: spotifySearch("Lumiere", "MACE")
+    songUrl: "https://open.spotify.com/track/09SJuGrR0qqmVvGqWIAiLe"
+  },
+  {
+    title: "Ovunque",
+    message: "Ovunque, purché insieme.",
+    photo: "IMG_6756.jpg",
+    songUrl: "https://open.spotify.com/track/1wVuPmvt6AWvTL5W2GJnzZ"
   },
   {
     title: "Il mio posto sicuro",
     message: "Sei il mio posto sicuro.",
-    photo: "IMG_6756.jpg",
-    songUrl: spotifySearch("Talking to the Moon", "Bruno Mars")
+    photo: "IMG_3030.JPG",
+    songUrl: "https://open.spotify.com/track/7ldyOPtbSh2t7iOEAsFOlR"
   },
   {
     title: "La nostra storia",
     message: "Non cambierei la nostra storia con nessun'altra.",
-    photo: "IMG_3030.JPG",
-    songUrl: spotifySearch("Quanto forte ti pensavo", "Madame")
+    photo: "IMG_1013.jpg",
+    songUrl: "https://open.spotify.com/track/7nl18LJP7p5c6NTQtcdusF"
   },
   {
     title: "La mia persona",
     message: "Grazie per essere la mia persona.",
-    photo: "IMG_1013.jpg",
-    songUrl: spotifySearch("Capo Horn", "Bresh Tedua")
+    photo: "IMG_0912.JPG",
+    songUrl: "https://open.spotify.com/track/0q6LuUqGLUiCPP1cbdwFs3"
   },
   {
     title: "Ogni giorno",
     message: "Mi fai innamorare anche nelle giornate più normali.",
-    photo: "IMG_0912.JPG",
-    songUrl: spotifySearch("On Melancholy Hill", "Gorillaz")
+    photo: "d5e598c3-e5be-4af3-8afe-0a533955ca19.JPG",
+    songUrl: "https://open.spotify.com/track/1AYUR3flSBS2aUiOos9g7r"
   },
   {
     title: "Semplicemente tu",
     message: "Tu, con tutti i tuoi pregi e difetti: sempre tu.",
-    photo: "d5e598c3-e5be-4af3-8afe-0a533955ca19.JPG",
-    songUrl: spotifySearch("Acqua", "MACE")
+    photo: "IMG_9556.jpg",
+    songUrl: "https://open.spotify.com/track/3u7bbColqgRndsd6RTeIim"
   },
   {
     title: "Il mio sorriso",
     message: "Il mio sorriso preferito nasce spesso da te.",
-    photo: "IMG_9556.jpg",
-    songUrl: spotifySearch("Conchiglie", "Andrea Laszlo De Simone")
+    photo: "IMG_6763.jpg",
+    songUrl: "https://open.spotify.com/track/62lJ2gqTN4JQf3pftLw9UG"
   },
   {
     title: "Quello che abbiamo",
     message: "Quello che abbiamo è una delle cose più belle che ho.",
-    photo: "IMG_6763.jpg",
-    songUrl: spotifySearch("Come foglie", "Malika Ayane")
+    photo: "Foto del 21-11-26 alle 06.15 2.JPG",
+    songUrl: "https://open.spotify.com/track/5l4Gq3UC0dHKSExIf5xD9N"
   },
   {
     title: "Ancora ricordi",
     message: "Se c'è una certezza, è che voglio ancora tanti ricordi con te.",
-    photo: "Foto del 21-11-26 alle 06.15 2.JPG",
-    songUrl: spotifySearch("Orange County", "Gorillaz")
+    photo: "IMG_8204.jpg",
+    songUrl: "https://open.spotify.com/track/2Ctj9DfXfh9kW3erTp907i"
   },
   {
     title: "Oggi e domani",
     message: "Sei il mio oggi e una parte di tutti i miei domani.",
-    photo: "IMG_8204.jpg",
-    songUrl: spotifySearch("Blueface", "Vaz Te Disme Izi Tedua")
+    photo: "IMG_5348.JPG",
+    songUrl: "https://open.spotify.com/track/2aPTvyE09vUCRwVvj0I8WK"
   },
   {
     title: "Tutto quello che verrà",
     message: "Non vedo l'ora di vivere tutto quello che ci aspetta.",
-    photo: "IMG_5348.JPG",
-    songUrl: spotifySearch("Sundress", "A$AP Rocky")
+    photo: "IMG_6507.jpg",
+    songUrl: "https://open.spotify.com/track/1ZSoYOrjGyqrAr12tEp892"
   },
   {
     title: "Casa",
     message: "Casa, per me, ha un po' il tuo nome.",
-    photo: "IMG_6507.jpg",
-    songUrl: spotifySearch("Ci pensero domani", "Pooh")
+    photo: "IMG_1427.jpg",
+    songUrl: "https://open.spotify.com/track/34SFDPte4y11mPVZ9HPcG5"
   },
   {
     title: "Speciale",
     message: "Sei molto più speciale di quanto immagini.",
-    photo: "IMG_1427.jpg",
-    songUrl: spotifySearch("L'amore e L'amore va", "Nigiotti Olly")
+    photo: "IMG_9453.jpg",
+    songUrl: "https://open.spotify.com/track/1jUkHIMc7UaJQuzWe5Iop2"
   },
   {
     title: "Altre mille avventure",
     message: "Altre mille avventure, risate e momenti solo nostri.",
-    photo: "IMG_9453.jpg",
-    songUrl: spotifySearch("Sweet Disposition", "The Temper Trap")
+    photo: "IMG_6757.jpg",
+    songUrl: "https://open.spotify.com/track/1T8YUlqrG15Tjetxhos6eJ"
   },
   {
     title: "Il regalo più bello",
     message: "Il regalo più bello è averti nella mia vita.",
-    photo: "IMG_6757.jpg",
-    songUrl: spotifySearch("Angel", "Kid Cudi")
-  },
-  {
-    title: "Ancora tu ❤️",
-    message: "E se potessi scegliere ancora, sceglierei sempre te.",
     photo: "IMG_8233.jpg",
-    songUrl: spotifySearch("She's Looking for Me", "Kid Cudi")
+    songUrl: "https://open.spotify.com/track/1WWCpeMyByhHYM2K9atukB"
   },
   {
     title: "Buon Natale, amore mio ❤️",
     message: "Buon Natale, amore mio. Ti sceglierei altre mille volte. ❤️",
     photo: "IMG_7861.jpg",
-    songUrl: spotifySearch("Willing to Trust", "Kid Cudi")
+    songUrl: "https://open.spotify.com/track/1OFQT3lHGbnn3x9jPtagXk"
   }
 ];
 
 const calendar = document.getElementById("calendar-grid");
 const progressText = document.getElementById("progress-text");
 const progressFill = document.getElementById("progress-fill");
-
 const modal = document.getElementById("memory-modal");
 const modalDay = document.getElementById("modal-day");
 const modalTitle = document.getElementById("memory-title");
@@ -185,7 +181,6 @@ function unlockedCount() {
 
   if (month < 12) return 0;
   if (month > 12) return 24;
-
   return Math.min(day, 24);
 }
 
@@ -202,7 +197,6 @@ function renderCalendar() {
     button.type = "button";
     button.className = "door";
     button.disabled = !isUnlocked;
-
     button.setAttribute(
       "aria-label",
       isUnlocked
