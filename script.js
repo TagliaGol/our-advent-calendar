@@ -3,9 +3,21 @@
 const TIME_ZONE = "Europe/Rome";
 
 const memories = [
-  { title: "Sempre te ❤️", message: "Se dovessi scegliere ancora, sceglierei sempre te. ❤️" },
-  { title: "Il tuo sorriso", message: "Il tuo sorriso è una delle mie cose preferite." },
-  { title: "La parte più bella", message: "Sei la parte più bella delle mie giornate." },
+  {
+  title: "Sempre te ❤️",
+  message: "Se dovessi scegliere ancora, sceglierei sempre te. ❤️",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/925F476F-F371-46BC-93FD-3E50B3B1D2B9.jpg"
+},
+{
+  title: "Il tuo sorriso",
+  message: "Il tuo sorriso è una delle mie cose preferite.",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_1410.jpg"
+},
+{
+  title: "La parte più bella",
+  message: "Sei la parte più bella delle mie giornate.",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_5357.JPG"
+},
   { title: "Un abbraccio", message: "Non mi stancherei mai dei tuoi abbracci." },
   { title: "Insieme", message: "Con te anche il niente diventa qualcosa di speciale." },
   { title: "Il mio pensiero felice", message: "Sei il mio pensiero felice." },
