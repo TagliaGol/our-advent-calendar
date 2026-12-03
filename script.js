@@ -18,11 +18,31 @@ const memories = [
   message: "Sei la parte più bella delle mie giornate.",
   photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_5357.JPG"
 },
-  { title: "Un abbraccio", message: "Non mi stancherei mai dei tuoi abbracci." },
-  { title: "Insieme", message: "Con te anche il niente diventa qualcosa di speciale." },
-  { title: "Il mio pensiero felice", message: "Sei il mio pensiero felice." },
-  { title: "Le tue stranezze", message: "Amo anche le tue piccole stranezze." },
-  { title: "Momenti nostri", message: "Vorrei poter fermare certi momenti con te." },
+  {
+  title: "Il tuo sorriso",
+  message: "Non mi stancherei mai dei tuoi abbracci.",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_3160.JPG"
+},
+{
+  title: "Insieme",
+  message: "Con te anche il niente diventa qualcosa di speciale.",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/8E0B3774-C6B2-4157-8EB6-644D3AFC9C5A.JPG"
+},
+{
+  title: "Il mio pensiero felice",
+  message: "Sei il mio pensiero felice.",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_1068.jpg"
+},
+{
+  title: "Le tue stranezze",
+  message: "Amo anche le tue piccole stranezze.",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_5354.JPG"
+},
+{
+  title: "Momenti nostri",
+  message: "Vorrei poter fermare certi momenti con te.",
+  photo: "https://raw.githubusercontent.com/TagliaGol/our-advent-calendar/main/IMG_0170.JPG"
+},
   { title: "Ovunque", message: "Ovunque, purché insieme." },
   { title: "Il mio posto sicuro", message: "Sei il mio posto sicuro." },
   { title: "La nostra storia", message: "Non cambierei la nostra storia con nessun'altra." },
