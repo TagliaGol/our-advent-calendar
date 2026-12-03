@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#35131f">
+  <title>24 giorni, un solo noi ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span>✦</span> DICEMBRE, INSIEME <span>✦</span></p>
+        <h1>24 giorni,<br><em>un solo noi.</em></h1>
+        <p class="intro">Un piccolo pensiero per rendere speciale ogni giorno che ci avvicina al Natale.</p>
+        <a class="gold-button" href="#calendar">Apri il tuo calendario <span>↓</span></a>
+        <p class="signature">Con tutto il mio amore <span>♥</span></p>
+      </div>
+      <div class="hero-bottom">SCORRI PER SCOPRIRE</div>
+    </section>
+
+    <section class="calendar-section" id="calendar">
+      <div class="section-heading">
+        <p class="eyebrow">IL NOSTRO DICEMBRE</p>
+        <h2>Un giorno alla volta</h2>
+        <p>Ogni casellina custodisce un pezzetto di noi.</p>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Il conto alla rovescia</span><strong id="progress-text">0 / 24</strong></div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+      <div class="calendar-grid" id="calendar-grid" aria-label="Calendario dell'Avvento"></div>
+      <p class="timezone-note">Le nuove caselline si aprono ogni giorno a mezzanotte, secondo l'ora italiana.</p>
+      <footer>Fatto con amore, per te <span>♥</span></footer>
+    </section>
+  </main>
+
+  <div class="modal" id="memory-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="memory-card" role="dialog" aria-modal="true" aria-labelledby="memory-title">
+      <button class="close-button" type="button" aria-label="Chiudi" data-close>×</button>
+      <p class="modal-day" id="modal-day">GIORNO 1</p>
+      <h2 id="memory-title">Un piccolo pensiero</h2>
+      <div class="memory-photo-wrap" id="memory-photo-wrap" hidden><img id="memory-photo" alt="Un nostro ricordo"></div>
+      <p class="memory-message" id="memory-message"></p>
+      <a class="song-link" id="song-link" target="_blank" rel="noopener" hidden>Ascolta la nostra canzone ♫</a>
+      <p class="modal-signoff">Sempre noi. <span>♥</span></p>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
